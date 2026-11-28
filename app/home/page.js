@@ -72,7 +72,7 @@ export default function Home() {
                     <h2 style={{ fontSize: 16 }}>{a.title}</h2>
                     <p className="muted">{a.text}</p>
                     <button className="btn" onClick={() => setModal(a.target)}>{a.btn}</button>
-                    <p className="muted">Usually reviewed within 2 working days.</p>
+
                   </>
                 )}
                 {s === "In review" && (
