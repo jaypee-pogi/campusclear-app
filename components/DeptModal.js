@@ -71,7 +71,7 @@ export default function DeptModal() {
           ) : (
             <button className="btn grow" onClick={close}>Done</button>
           )}
-          <Link href="/help" onClick={close} className="btn light grow">Contact support</Link>
+          <Link href="/support" onClick={close} className="btn light grow">Contact support</Link>
         </div>
         <p className="muted">Review time: usually 2 working days</p>
       </div>

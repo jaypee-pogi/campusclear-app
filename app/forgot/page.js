@@ -33,7 +33,7 @@ export default function Forgot() {
       <div className="login-form">
         <div className="toprow">
           <Link href="/">← Back to sign in</Link>
-          <Link href="/help">Contact support ↗</Link>
+          <Link href="/contact">Contact support ↗</Link>
         </div>
 
         {step === "ask" && (

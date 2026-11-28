@@ -32,7 +32,7 @@ export default function Login() {
       <form className="login-form" onSubmit={submit}>
         <div className="toprow">
           <span />
-          <span className="muted">Need a hand? <Link href="/help"><b>Contact support ↗</b></Link></span>
+          <span className="muted">Need a hand? <Link href="/contact"><b>Contact support ↗</b></Link></span>
         </div>
         <p className="eyebrow">Welcome back</p>
         <h1>Your next chapter awaits.</h1>
