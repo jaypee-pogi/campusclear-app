@@ -1,0 +1,50 @@
+.overlay{position:fixed;inset:0;background:rgba(23,53,43,.5);display:grid;place-items:center;z-index:10;padding:16px}
+.modal{background:#fff;border-radius:14px;padding:24px;max-width:440px;width:100%;display:flex;flex-direction:column;gap:12px}
+.modal h2{font-size:18px}
+.row{display:flex;gap:10px;justify-content:flex-end}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn{display:inline-block}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0}
+.dot::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--forest);margin-right:8px}
+.toggle{width:44px;height:24px;border-radius:99px;background:#c9d3cc;position:relative;padding:0;flex-shrink:0}
+.toggle.on{background:var(--forest)}
+.toggle i{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
+.toggle.on i{left:23px}
+.banner{background:var(--mint);border-radius:12px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.badge{background:var(--forest);color:#fff;border-radius:99px;padding:0 7px;font-size:11px;margin-left:6px}
+.field textarea{padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-weight:400;min-height:90px}
+.field input[readonly]{background:var(--paper)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:800px){.cards3,.two{grid-template-columns:1fr}}    
+.user{position:relative}
+.userbtn{display:flex;gap:10px;align-items:center;background:none;text-align:left;padding:4px 6px;border-radius:8px;color:inherit}
+.backdrop{position:fixed;inset:0;z-index:15}
+.menu{position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;width:230px;z-index:20;box-shadow:0 8px 24px rgba(23,53,43,.12)}
+.menu hr{border:0;border-top:1px solid var(--line);margin:10px 0}
+.menu a,.menu button{display:flex;justify-content:space-between;width:100%;padding:10px;border-radius:8px;background:none;color:inherit;text-align:left}
+.menu a:hover,.menu button:hover{background:var(--mint)}
+.bell{position:relative;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:var(--ink)}
+.bell:hover,.bell.on{background:var(--mint)}
+.belldot{position:absolute;top:7px;right:8px;width:8px;height:8px;border-radius:50%;background:#d9822b;box-shadow:0 0 0 2px #fff}
+.toprow{display:flex;justify-content:space-between;font-size:12px;margin-bottom:24px}
+.okbox{background:var(--mint);border-radius:10px;padding:16px}
+.docrow{display:flex;align-items:center;gap:16px;background:var(--paper);border-radius:10px;padding:14px 16px;margin-top:10px;cursor:pointer}
+.docrow:hover{background:var(--mint)}
+.docrow .info{flex:1}
+.doctag{font-size:11px;font-weight:700;width:34px;color:var(--muted)}
+.idcard{background:var(--mint);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:4px}
+.eyebrow{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--forest);font-weight:600}
+.pwwrap{position:relative;display:block}
+.pwwrap input{width:100%;padding-right:44px}
+.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;color:var(--muted);padding:6px;border-radius:6px;display:grid;place-items:center}
+.eye:hover{color:var(--ink)}
+.checkrow{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.checkrow label{display:flex;gap:8px;align-items:center;color:var(--muted)}
+.err{color:#b3261e;font-size:13px}
+.toprow{display:flex;justify-content:space-between;font-size:12px;margin-bottom:24px}
+.okbox{background:var(--mint);border-radius:10px;padding:16px}
+.latest-row{display:flex;gap:12px;align-items:center;padding:14px 0;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.tick{width:28px;height:28px;border-radius:50%;background:var(--ok);color:var(--ok-ink);display:grid;place-items:center;flex-shrink:0;font-size:13px}
+.tick.review{background:var(--violet);color:var(--violet-ink)}
