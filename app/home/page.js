@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <Shell crumb="Home">
       <div>
-        <h1>A clear path to your next chapter, Jaypee.</h1>
+        <h1>A clear path to your next chapter.</h1>
         <p className="muted">Welcome back, {user.name.split(" ")[0]}. Here’s where your clearance stands.</p>
       </div>
       <div className="grid">
